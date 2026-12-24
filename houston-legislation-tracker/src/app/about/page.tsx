@@ -10,10 +10,10 @@ export const metadata = pageMetadata({
 });
 
 const principles = [
-  ["Accuracy", "We prioritize primary sources, such as bill text, agency documents, and court records. When we find an error, we correct it and say what changed."],
-  ["Transparency", "Sources are linked on every legislation page and article. When a source is a group that supports or opposes a law, we label it that way."],
+  ["Accuracy", "We prioritize primary sources, such as bill text, agency documents, and court records, and use credible secondary sources if including specific analysis. If errors are committed, we update the tracker or article and state new changes."],
+  ["Transparency", "Sources are linked on every legislation page and article, and any partisan sources are appropriately labeled as such and placed within context when including in an article."],
   ["Nonpartisanship", "We do not endorse political parties, candidates, or legislation. Arguments for and against a law are attributed to the people who make them."],
-  ["Student focus", "We prioritize legislation with meaningful effects on students and young people, and we say plainly when the effects are not yet clear."],
+  ["Student focus", "We prioritize legislation with meaningful effects on students and young people primarily within Houston, but broadly across Texas if a policy is especially impactful. If the effects of a policy are not yet clear, we label it as such."],
 ];
 
 export default function AboutPage() {
@@ -34,11 +34,11 @@ export default function AboutPage() {
             <h2 id="why-h" className="text-2xl font-extrabold">Why was it created?</h2>
             <p className="mt-3 text-lg text-soft">Legislation can be difficult to follow for several reasons:</p>
             <ul className="mt-3 list-disc space-y-1 pl-6 text-lg text-soft">
-              <li>Bills change as they move through the legislative process.</li>
-              <li>Laws take effect at different times.</li>
+              <li>Bills change as they move through the legislative process, making transparency opaque at best.</li>
+              <li>Laws take effect at different times, so knowing when their impacts will occur becomes less reliable.</li>
               <li>Putting a law into practice can take months or years.</li>
-              <li>News coverage is often fragmented across many stories.</li>
-              <li>Students rarely have an easy place to learn what a law means for them.</li>
+              <li>News coverage is often fragmented across many stories, making it difficult to pinpoint its actual efficacy.</li>
+              <li>Students rarely have an easy place to learn what a law means for them, since policymakers and media are rarely based in a student's perspective.</li>
             </ul>
           </section>
 
@@ -46,10 +46,11 @@ export default function AboutPage() {
             <h2 id="approach-h" className="text-2xl font-extrabold">Our approach</h2>
             <ul className="mt-3 list-disc space-y-1 pl-6 text-lg text-soft">
               <li>We track legislation over time. Each law has a permanent page with a timeline and every update we publish.</li>
-              <li>We explain complicated policy in plain English.</li>
+              <li>Articles and trackers convert complicated political jargon into understandable language that focuses on the tangible effects of a policy.</li>
               <li>We link to primary sources.</li>
-              <li>We separate facts from political arguments: what the law says, what supporters say, what opponents say, what has happened, and what remains uncertain.</li>
+              <li>We maintain nonpartisanship and therefore separate objective facts from partial political analysis: what the law says, what supporters say, what opponents say, what has happened, and what remains uncertain.</li>
               <li>We update legislation pages as new developments occur, and every page shows when it was last updated.</li>
+              <li>Our social media pages similarly track legislation covered on our website in video format.</li>
             </ul>
           </section>
         </div>
